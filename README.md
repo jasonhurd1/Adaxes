@@ -2,7 +2,7 @@
 Softerra Adaxes custom-command scripts
 
 ### Execute scripts in Adaxes
-Instead of copy/pasting the contents directly into adaxes, you can have a script repo on the Adaxes host server and invoke the script like this in Adaxes: 
+Instead of copy/pasting the contents directly into adaxes, you can have a script repo on the Adaxes host server and invoke the script like this: 
 
 #### Create a new custom command
 Always > Run Powershell Script 'example.ps1' for the user
